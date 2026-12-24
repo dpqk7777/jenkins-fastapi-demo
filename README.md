@@ -39,3 +39,8 @@ GitHub automatically notifies Jenkins when changes are pushed.
 
 ## GitHub Webhook
 GitHub automatically notifies Jenkins when changes are pushed.
+
+## Version 1.1.0
+New API endpoint:
+GET /api/v1/multiply
+The application supports addition and multiplication.
