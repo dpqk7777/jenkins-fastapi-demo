@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.0.2"
 
 app = FastAPI(
     title="Jenkins FastAPI Demo",
